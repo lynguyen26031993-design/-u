@@ -1,1 +1,2 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/NTTTTTTTT/upload/refs/heads/main/content/2660313c49ad4e8eb6822bc3964d0d69_obf.lua",true))()
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/NTTTTTTTT/upload/refs/heads/main/content/068647ac5cf84131b23161c8d6bbbc83_obf.lua",true))()
